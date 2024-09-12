@@ -1,4 +1,4 @@
-## ### Week 1: Report 1
+# Week 1: Report 1
 ## Week of 09/05/2024
 
 This week, I created a wooden tea coaster using the laser cutter at Jacobs. The design (as shown below) was inspired by a traditional Japanese wave pattern. I chose this design because I wanted to use a coaster that is simple yet timeless.
@@ -11,3 +11,4 @@ Since it was my first time using the laser cutter, I worked with Jeongmin to fam
 
 ![IMG_1661](https://github.com/user-attachments/assets/38e7cace-065f-450a-8749-5ae4058b1c46)
 
+![IMG_1674](https://github.com/user-attachments/assets/e13df51d-3966-4c2b-ae58-adb3aeacbaa1)

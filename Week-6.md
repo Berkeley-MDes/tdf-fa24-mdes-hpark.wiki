@@ -1,0 +1,17 @@
+## Week 6: Report 6
+### Week of 10/10/2024
+
+For this week, I watched the video demonstration to solder the stemma QT interface board. Then, I downloaded the project files and opened them in Visual Studio Code to work on the assignment. At first, I was stuck in Visual Studio Code with issues surrounding compilation, but after getting help from classmates, I was able to successfully experiment with the two stemma-based sensor projects.
+
+This is the code that I worked with.
+<img width="1512" alt="Screenshot 2024-10-10 at 2 14 35 PM" src="https://github.com/user-attachments/assets/fcd95bcf-49cd-4fd6-91aa-cde748112d93">
+
+After completing this week's assignment, I formed a group with Subin and Jeongmin to work on our second project, which is building a digital ecosystem. After several meetings, we came up with a proposal which is briefly outlined below:
+
+Introduction: Our system is designed to help mitigate conflicts between roommates by creating a calming atmosphere. It utilizes machine learning to detect the sounds of fighting or conflict and responds by playing dance music. In addition, the system monitors the user’s heart rate using a pulse sensor. Based on the detected pulse rate, the system adjusts the color of an LED, ranging from red to green, to reflect stress levels visually. The components used in this project include a Particle Photon2, machine learning for sound recognition, a pulse sensor, and LED light strips. The system leverages cloud-based processing for sound classification, alongside local sensor data for real-time feedback.
+
+Objective: The goal is to create a system that can autonomously recognize conflict situations (via sound detection) and provide both auditory (music) and visual (LED color) feedback to help calm the situation and the individuals involved.
+
+**Reflection:** In completing the Stemma QT sensor project, I gained a deeper understanding of how sensor modules integrate with microcontroller platforms like Photon 2. The soldering process, though intricate, was essential in ensuring reliable connections between the sensor modules and the system. The hands-on experimentation allowed me to observe real-time data acquisition, demonstrating the simplicity and effectiveness of Stemma’s plug-and-play design. The ease of configuring the project using Particle tools in Visual Studio Code highlighted how accessible it is to work with hardware and software in tandem. Overall, this project reinforced the importance of sensor calibration and how data-driven systems can be fine-tuned for a wide range of applications.
+
+**Speculations:** Looking ahead, I foresee significant potential for the expansion of Stemma-based systems in various industries, especially in IoT and environmental monitoring. With more sophisticated sensor modules and wireless communication capabilities, these systems could be deployed for real-time air quality tracking, smart agriculture, or even personalized health monitoring. In particular, advancements in sensor accuracy and power efficiency could allow for low-maintenance, high-performance devices in remote locations. It’s exciting to think how such modular, accessible systems could contribute to solving global challenges by providing scalable and adaptable sensor networks.

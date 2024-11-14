@@ -1,4 +1,11 @@
 ## Week 11: Report 11
-### Week of Nov 14, 2024
+### Week of 11/14/2024
 
-For this week, I presented my final video of Project 3 during class and worked on my final report.
+For this week, I presented my final video of Project 3 during class and worked on my final report. These are some pages from my final report:
+![Slide 4](https://github.com/user-attachments/assets/2516fd8d-7788-4f2f-9be6-9552ef8d9661)
+
+![Slide 15](https://github.com/user-attachments/assets/887c10a0-9e80-4dbf-a9d0-e72c51a4f98b)
+
+**Reflection:** I was able to successfully develop an interactive model using the ZeroWidth Workbench, choosing the "platypus" challenge level to explore building a knowledge interface with LLMs. My project consisted of four initial experiments, each designed to test and refine different aspects of agent interaction and response accuracy. In my initial experiments, I tested the LLM’s conversational flow, added direct training prompts, incorporated my resume for contextual responses, and introduced additional variables. For my final project, I combined these experiments by creating a knowledge base from my TDF weekly reports and optimizing response parameters such as temperature and similarity threshold. My findings revealed that lowering the temperature and increasing the similarity threshold improved the focus and relevance of responses, particularly when applying insights to her future UX design goals. This project gave me valuable experience in fine-tuning conversational AI to create a responsive and context-aware agent.
+
+**Speculations:** In building agents and assistants with LLMs, AI could play multiple roles that enhance interactivity, personalization, and efficiency. First, AI can act as a dynamic conversational engine, processing and generating natural language responses that adapt to the user’s language and preferences. It could also serve as an information synthesizer, gathering and analyzing data from various sources to provide relevant and timely responses or recommendations. Furthermore, AI could play a learning role, continuously improving the agent's accuracy and relevance by learning from user interactions and adjusting responses accordingly. As a personalization tool, it might adjust its tone, style, and even its displayed "personality" to align better with individual user expectations. Finally, AI could become a predictive assistant, analyzing patterns in user behavior to proactively offer guidance or perform tasks, making the agent feel more intuitive and genuinely helpful. These roles collectively enable AI to craft more nuanced, context-aware interactions that align with evolving user needs.

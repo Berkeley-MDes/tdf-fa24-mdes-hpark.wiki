@@ -4,6 +4,11 @@
 For this week, my group members (Jeongmin and Subin) and I worked on finalizing our project and the video.
 This is the link to our final project video: https://www.youtube.com/watch?v=Mkrjj4jm3fM
 
+<img width="1920" alt="Diagram" src="https://github.com/user-attachments/assets/c0213647-e81b-426a-bd10-936bc011eacc">
+
+<img width="1920" alt="Challenge Results" src="https://github.com/user-attachments/assets/2f5a6f3e-5401-4964-9c90-23c2b70b41bf">
+
+
 **Reflection**
 
 My role in the "Roommate Conflict Calming System" project centered on the detailed design and structural development of the machine’s physical components, utilizing Autodesk Fusion 360. Through iterative CAD modeling, I created functional and aesthetically integrated housings for the Particle Photon2, pulse sensor, LED light strip, and speaker. This groundwork ensured seamless assembly, durability, and ease of use, aligning each physical element with the system’s overall calming objectives. Reflecting on the project, this experience honed my skills in bridging digital design with tangible outcomes, reinforcing the importance of user-centered design principles in crafting effective, real-world solutions.
